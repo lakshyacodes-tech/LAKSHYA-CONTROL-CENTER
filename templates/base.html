@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LAKSHYA CONTROL CENTER</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="wrap"><header><div class="mark">L</div><div><div class="brand">LAKSHYA</div><div class="sub">CONTROL CENTER</div></div><span class="pill">SECURE CONSOLE</span></header>
+{% with messages = get_flashed_messages() %}{% if messages %}<section class="notice">{% for m in messages %}<p>{{m}}</p>{% endfor %}</section>{% endif %}{% endwith %}
+{% block content %}{% endblock %}<footer>LAKSHYACODES · Authorized access only</footer></main></body></html>
