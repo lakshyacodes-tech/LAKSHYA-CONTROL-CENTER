@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}
+<section class="panel login"><p class="eyebrow">OWNER / ADMIN ACCESS</p><h1>Welcome back.</h1><p class="muted">Sign in to manage LAKSHYA DEBLOATER.</p>
+<form method="post"><input type="hidden" name="_csrf" value="{{csrf_token()}}"><label>Username</label><input name="username" autocomplete="username" required><label>Password</label><input type="password" name="password" autocomplete="current-password" required><button>Sign in <span>→</span></button></form></section>
+{% endblock %}
